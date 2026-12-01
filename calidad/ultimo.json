@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-11-23T21:32:49.165104-03:00",
+  "fecha": "2026-12-01T00:27:45.069111-03:00",
   "sitio": "https://www.pettgo.cl",
   "conteo": {
     "critico": 0,
@@ -162,7 +162,7 @@
       "problema": "Valor no permitido en categoria",
       "detalle": "'alimento' no corresponde a la oferta definida por el equipo",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -192,7 +192,7 @@
       "problema": "Temática no verificable automáticamente",
       "detalle": "https://www.instagram.com/mundo.deblue/: red social que bloquea robots; revisar a mano que sea de mascotas",
       "url": "https://www.instagram.com/mundo.deblue/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -202,7 +202,7 @@
       "problema": "Temática no verificable automáticamente",
       "detalle": "https://www.instagram.com/mundo.deblue/: red social que bloquea robots; revisar a mano que sea de mascotas",
       "url": "https://www.instagram.com/mundo.deblue/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -212,7 +212,7 @@
       "problema": "Temática no verificable automáticamente",
       "detalle": "https://www.instagram.com/mundo.deblue/: red social que bloquea robots; revisar a mano que sea de mascotas",
       "url": "https://www.instagram.com/mundo.deblue/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -222,7 +222,7 @@
       "problema": "Temática no verificable automáticamente",
       "detalle": "https://www.instagram.com/mundo.deblue/: red social que bloquea robots; revisar a mano que sea de mascotas",
       "url": "https://www.instagram.com/mundo.deblue/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -232,7 +232,7 @@
       "problema": "Temática no verificable automáticamente",
       "detalle": "https://www.instagram.com/mundo.deblue/: red social que bloquea robots; revisar a mano que sea de mascotas",
       "url": "https://www.instagram.com/mundo.deblue/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -242,7 +242,7 @@
       "problema": "Temática no verificable automáticamente",
       "detalle": "https://www.instagram.com/mundo.deblue/: red social que bloquea robots; revisar a mano que sea de mascotas",
       "url": "https://www.instagram.com/mundo.deblue/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -252,7 +252,7 @@
       "problema": "Temática no verificable automáticamente",
       "detalle": "https://www.instagram.com/p/DfZ6J1yB1-A/: red social que bloquea robots; revisar a mano que sea de mascotas",
       "url": "https://www.instagram.com/p/DfZ6J1yB1-A/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -262,7 +262,7 @@
       "problema": "Temática no verificable automáticamente",
       "detalle": "https://www.instagram.com/mundo.deblue/: red social que bloquea robots; revisar a mano que sea de mascotas",
       "url": "https://www.instagram.com/mundo.deblue/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
