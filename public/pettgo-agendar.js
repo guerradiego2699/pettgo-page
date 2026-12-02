@@ -49,9 +49,22 @@
     var css = document.createElement("style");
     css.textContent = ".pettgo-agendar-btn{margin-top:10px;width:100%;padding:11px 16px;border:0;border-radius:999px;background:#a82f29;color:#fff;font:700 14px/1 'Plus Jakarta Sans',system-ui,sans-serif;cursor:pointer;transition:background .15s,transform .15s}.pettgo-agendar-btn:hover{background:#8a241f;transform:translateY(-1px)}.pettgo-agendar-btn:focus-visible{outline:3px solid #fad5d3;outline-offset:2px}";
     document.head.appendChild(css);
+    // Solo se ofrece agendar en las veterinarias que el asistente conoce (las de su hoja). Se compara igual que lo
+    // hace el servidor: sin mayúsculas ni tildes, y por igualdad o por contener el nombre. Si la lista no carga
+    // (servidor caído o dormido), no se muestra ningún botón.
+    var conocidas = null;
+    var norm = function (t) { return String(t).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/\s+/g, " ").trim(); };
+    var conocida = function (nombre) {
+      var n = norm(nombre);
+      return !!conocidas && conocidas.some(function (c) { return c === n || c.indexOf(n) >= 0 || n.indexOf(c) >= 0; });
+    };
+    fetch(base + "/vets").then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      if (j && Array.isArray(j.vets)) { conocidas = j.vets.map(function (v) { return norm(v.nombre); }).filter(Boolean); poner(); }
+    }).catch(function () { /* sin lista: sin botones */ });
     var poner = function () {
+      if (!conocidas) return;
       document.querySelectorAll('a[href^="/veterinarias/"]').forEach(function (card) {
-        var h = card.querySelector("h3"); if (!h || card.querySelector(".pettgo-agendar-btn")) return;
+        var h = card.querySelector("h3"); if (!h || card.querySelector(".pettgo-agendar-btn") || !conocida(h.textContent)) return;
         var b = document.createElement("button");
         b.type = "button"; b.className = "pettgo-agendar-btn"; b.textContent = "Agendar Cita Veterinaria";
         b.onclick = function (e) { e.preventDefault(); e.stopPropagation(); window.PettGo.agendar(h.textContent.trim()); };
