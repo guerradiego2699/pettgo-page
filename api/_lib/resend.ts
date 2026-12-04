@@ -140,12 +140,13 @@ export async function enviarAvisoRespuesta(datos: DatosAviso) {
   })
 }
 
-export const TIPOS_INFORME = ["tendencias", "calidad", "mantenimiento"] as const
+export const TIPOS_INFORME = ["tendencias", "calidad", "mantenimiento", "finanzas"] as const
 
 const NOMBRE_TIPO: Record<(typeof TIPOS_INFORME)[number], string> = {
   tendencias: "Tendencias",
   calidad: "Control de calidad",
   mantenimiento: "Mantenimiento",
+  finanzas: "Finanzas",
 }
 
 interface DatosInforme {

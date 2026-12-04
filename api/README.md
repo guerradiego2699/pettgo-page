@@ -28,8 +28,8 @@ migraciones y variables de entorno necesarias.
   indicadores de usuarios/mascotas/veterinarias/especialistas/comunidad y origen de
   visitas, todo desde las tablas reales. Acepta `?periodo=diario|semanal|mensual`.
 - **`POST /api/admin/informes`** — solo admin. Envía por correo (con el PDF adjunto, generado
-  en el navegador) un informe de la sección Informes (`tipo`: `tendencias`, `calidad` o
-  `mantenimiento`) a cualquier destinatario.
+  en el navegador) un informe de la sección Informes (`tipo`: `tendencias`, `calidad`,
+  `mantenimiento` o `finanzas`) a cualquier destinatario.
 
 ### Gestión de Proyecto (`/api/admin/proyecto`, un solo endpoint, todo solo admin)
 
