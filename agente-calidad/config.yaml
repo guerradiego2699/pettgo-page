@@ -27,8 +27,8 @@ tablas:
     columnas:
       precio: [precio_ref]
       nombre: [nombre]
-    valores_no_permitidos:
-      categoria: [alimento]          # PettGo solo publica accesorios
+    # (sin valores_no_permitidos: "alimento" es una de las 6 categorías vigentes del sitio)
+    columna_pyme: pyme_nombre        # los enlaces que no se pueden verificar se agrupan por pyme
     # "Ver en la tienda" pasa por /api/ir/{id}; el agente lee el destino sin contar el clic
     enlace_publico: /api/ir/{id}
     tematica_mascotas: true          # el destino tiene que ser de mascotas (si no, es crítico)

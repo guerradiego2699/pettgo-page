@@ -337,6 +337,15 @@ TEXTO_DOMINIO_ESTACIONADO = re.compile(
 _CACHE_URL: dict[str, dict] = {}
 
 
+NOMBRE_RED = {"instagram.com": "Instagram", "facebook.com": "Facebook", "tiktok.com": "TikTok", "x.com": "X (Twitter)",
+              "twitter.com": "X (Twitter)", "linkedin.com": "LinkedIn", "wa.me": "WhatsApp", "whatsapp.com": "WhatsApp"}
+
+
+def nombre_red(url: str) -> str:
+    host = (urlparse(url).hostname or "").lower()
+    return next((n for d, n in NOMBRE_RED.items() if host == d or host.endswith("." + d)), host)
+
+
 def bloquea_robots(url: str) -> bool:
     host = (urlparse(url).hostname or "").lower()
     return any(host == d or host.endswith("." + d) for d in DOMINIOS_QUE_BLOQUEAN_ROBOTS)
@@ -426,7 +435,8 @@ def revisar_enlaces_publicos(cfg, rep: Reporte, datos_bd):
             continue
         for f in filas:
             if esta_activo(f, mapa) and f.get("id") is not None:
-                tareas.append((tabla, tconf, etiqueta_registro(f, mapa), sitio + tconf["enlace_publico"].format(**f)))
+                pyme = str(f.get(tconf.get("columna_pyme", "pyme_nombre")) or "").strip() or "Pyme sin nombre"
+                tareas.append((tabla, tconf, etiqueta_registro(f, mapa), sitio + tconf["enlace_publico"].format(**f), pyme))
     if not tareas:
         return
 
@@ -442,7 +452,10 @@ def revisar_enlaces_publicos(cfg, rep: Reporte, datos_bd):
         resueltos = list(ex.map(lambda t: destino(t[3]), tareas))
     revisar_urls([loc for estado, loc in resueltos if estado in (301, 302, 303, 307, 308)], int(cfg.get("hilos", 10)))
 
-    for (tabla, tconf, ident, enlace), (estado, loc) in zip(tareas, resueltos):
+    # Lo que no se puede verificar porque la red social bloquea a los robots se informa una sola vez por pyme
+    # y red (no producto por producto): el problema es el perfil de la pyme, no cada producto.
+    no_verificables: dict[tuple, dict] = {}
+    for (tabla, tconf, ident, enlace, pyme), (estado, loc) in zip(tareas, resueltos):
         rep.metricas["enlaces_productos"] += 1
         if estado not in (301, 302, 303, 307, 308) or not loc.startswith("http"):
             rep.agregar("critico", "Enlace del registro", tabla, ident, "El enlace no lleva a ningún sitio",
@@ -455,11 +468,21 @@ def revisar_enlaces_publicos(cfg, rep: Reporte, datos_bd):
             continue
         if bloquea_robots(loc):
             if not es_de_mascotas(loc, res["titulo"], ""):
-                rep.agregar("menor", "Enlace del registro", tabla, ident, "Temática no verificable automáticamente",
-                            f"{limpio}: red social que bloquea robots; revisar a mano que sea de mascotas", limpio)
+                g = no_verificables.setdefault((tabla, pyme, nombre_red(loc)), {"productos": [], "urls": []})
+                g["productos"].append(re.sub(r" \(id [0-9a-f-]+\)$", "", ident))
+                if limpio not in g["urls"]:
+                    g["urls"].append(limpio)
         elif not es_de_mascotas(loc, res["titulo"], res["texto"]):
             rep.agregar("critico", "Enlace del registro", tabla, ident, "El enlace no lleva a algo de mascotas",
                         f"{limpio} — título de la página: '{res['titulo'] or 'sin título'}'", limpio)
+
+    for (tabla, pyme, red), g in no_verificables.items():
+        n = len(g["productos"])
+        muestra = ", ".join(g["productos"][:2]) + (f" y {n - 2} más" if n > 2 else "")
+        rep.agregar("menor", "Enlace del registro", tabla, f"Pyme: {pyme} ({n} producto{'s' if n != 1 else ''})",
+                    "Temática no verificable automáticamente",
+                    f"Los enlaces de esta pyme son de {red}, que bloquea a los robots; revisar a mano una vez que el perfil sea "
+                    f"de mascotas. Productos: {muestra}", g["urls"][0])
 
 
 # ----------------------------------------------------------------------------
