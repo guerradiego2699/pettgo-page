@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-04T02:53:44.075159-03:00",
+  "fecha": "2026-12-04T02:56:33.348256-03:00",
   "sitio": "https://www.pettgo.cl",
   "conteo": {
     "critico": 16,
@@ -22,7 +22,7 @@
       "problema": "Campo vacío: phone",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "critico",
@@ -32,7 +32,7 @@
       "problema": "Campo vacío: phone",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "critico",
@@ -42,7 +42,7 @@
       "problema": "Campo vacío: phone",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "critico",
@@ -52,7 +52,7 @@
       "problema": "Campo vacío: phone",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "critico",
@@ -62,7 +62,7 @@
       "problema": "Campo vacío: phone",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "critico",
@@ -72,7 +72,7 @@
       "problema": "Campo vacío: phone",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "critico",
@@ -82,7 +82,7 @@
       "problema": "Campo vacío: phone",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "critico",
@@ -92,7 +92,7 @@
       "problema": "Campo vacío: phone",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "critico",
@@ -102,7 +102,7 @@
       "problema": "Campo vacío: phone",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "critico",
@@ -112,7 +112,7 @@
       "problema": "Campo vacío: phone",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "critico",
@@ -122,7 +122,7 @@
       "problema": "Campo vacío: phone",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "critico",
@@ -132,7 +132,7 @@
       "problema": "Campo vacío: phone",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "critico",
@@ -142,7 +142,7 @@
       "problema": "Campo vacío: phone",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "critico",
@@ -152,7 +152,7 @@
       "problema": "Campo vacío: phone",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "critico",
@@ -162,7 +162,7 @@
       "problema": "Campo vacío: phone",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "critico",
@@ -172,7 +172,7 @@
       "problema": "Campo vacío: phone",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -192,7 +192,7 @@
       "problema": "Campo vacío: contact_email",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -202,7 +202,7 @@
       "problema": "Campo vacío: photos",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -212,7 +212,7 @@
       "problema": "Campo vacío: schedule",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -222,7 +222,7 @@
       "problema": "Campo vacío: contact_email",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -232,7 +232,7 @@
       "problema": "Campo vacío: photos",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -242,7 +242,7 @@
       "problema": "Campo vacío: schedule",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -252,7 +252,7 @@
       "problema": "Campo vacío: contact_email",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -262,7 +262,7 @@
       "problema": "Campo vacío: photos",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -272,7 +272,7 @@
       "problema": "Campo vacío: schedule",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -282,7 +282,7 @@
       "problema": "Campo vacío: contact_email",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -292,7 +292,7 @@
       "problema": "Campo vacío: photos",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -302,7 +302,7 @@
       "problema": "Campo vacío: schedule",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -312,7 +312,7 @@
       "problema": "Campo vacío: contact_email",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -322,7 +322,7 @@
       "problema": "Campo vacío: photos",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -332,7 +332,7 @@
       "problema": "Campo vacío: schedule",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -342,7 +342,7 @@
       "problema": "Campo vacío: contact_email",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -352,7 +352,7 @@
       "problema": "Campo vacío: photos",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -362,7 +362,7 @@
       "problema": "Campo vacío: schedule",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -372,7 +372,7 @@
       "problema": "Campo vacío: contact_email",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -382,7 +382,7 @@
       "problema": "Campo vacío: photos",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -392,7 +392,7 @@
       "problema": "Campo vacío: schedule",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -402,7 +402,7 @@
       "problema": "Campo vacío: contact_email",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -412,7 +412,7 @@
       "problema": "Campo vacío: photos",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -422,7 +422,7 @@
       "problema": "Campo vacío: schedule",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -432,7 +432,7 @@
       "problema": "Campo vacío: contact_email",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -442,7 +442,7 @@
       "problema": "Campo vacío: photos",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -452,7 +452,7 @@
       "problema": "Campo vacío: schedule",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -462,7 +462,7 @@
       "problema": "Campo vacío: contact_email",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -472,7 +472,7 @@
       "problema": "Campo vacío: photos",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -482,7 +482,7 @@
       "problema": "Campo vacío: schedule",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -492,7 +492,7 @@
       "problema": "Campo vacío: contact_email",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -502,7 +502,7 @@
       "problema": "Campo vacío: photos",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -512,7 +512,7 @@
       "problema": "Campo vacío: schedule",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -522,7 +522,7 @@
       "problema": "Campo vacío: contact_email",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -532,7 +532,7 @@
       "problema": "Campo vacío: photos",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -542,7 +542,7 @@
       "problema": "Campo vacío: schedule",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -552,7 +552,7 @@
       "problema": "Campo vacío: contact_email",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -562,7 +562,7 @@
       "problema": "Campo vacío: photos",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -572,7 +572,7 @@
       "problema": "Campo vacío: schedule",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -582,7 +582,7 @@
       "problema": "Campo vacío: contact_email",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -592,7 +592,7 @@
       "problema": "Campo vacío: photos",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -602,7 +602,7 @@
       "problema": "Campo vacío: schedule",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -612,7 +612,7 @@
       "problema": "Campo vacío: contact_email",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -622,7 +622,7 @@
       "problema": "Campo vacío: photos",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -632,7 +632,7 @@
       "problema": "Campo vacío: schedule",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -642,7 +642,7 @@
       "problema": "Campo vacío: contact_email",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -652,7 +652,7 @@
       "problema": "Campo vacío: photos",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -662,7 +662,7 @@
       "problema": "Campo vacío: schedule",
       "detalle": "",
       "url": "",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -672,7 +672,7 @@
       "problema": "Temática no verificable automáticamente",
       "detalle": "Los enlaces de esta pyme son de Instagram, que bloquea a los robots; revisar a mano una vez que el perfil sea de mascotas. Productos: Champu para perros espuma",
       "url": "https://www.instagram.com/pettgocl/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -682,7 +682,7 @@
       "problema": "Temática no verificable automáticamente",
       "detalle": "Los enlaces de esta pyme son de Instagram, que bloquea a los robots; revisar a mano una vez que el perfil sea de mascotas. Productos: Pelota olfativa, Pelota Didáctica y 5 más",
       "url": "https://www.instagram.com/mundo.deblue/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
@@ -692,7 +692,7 @@
       "problema": "Temática no verificable automáticamente",
       "detalle": "Los enlaces de esta pyme son de Instagram, que bloquea a los robots; revisar a mano una vez que el perfil sea de mascotas. Productos: PETFAMILY CERDO NÓRDICO",
       "url": "https://www.instagram.com/p/DfZ6J1yB1-A/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "severidad": "menor",
