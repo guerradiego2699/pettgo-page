@@ -18,10 +18,7 @@ import {
 } from "recharts"
 import { useAuth } from "../../context/AuthContext"
 import { nf, pctS, pct1, PERIODO_PREV } from "../../lib/tendenciasTexto"
-import { analisisLocal } from "../../lib/tendenciasAnalisis"
 import { CATEGORIAS_PRODUCTO, etiquetaIdCategoria } from "../../lib/categoriasProducto"
-import { construirInformePdf } from "../../lib/informePdf"
-import { construirInformeExcel } from "../../lib/informeExcel"
 import type { PeriodoTendencias, ProductoTendencia, TendenciasResponse } from "../../types/tendencias"
 
 const PALETA = ["#c96f2c", "#292524", "#0ea5e9", "#f0aa66", "#5c2a22", "#2f6f5e"]
@@ -122,7 +119,7 @@ function PayList({ filas }: { filas: { nombre: string; valor: number; pct?: stri
 
 function AdminTendencias() {
   const { session } = useAuth()
-  const [tab, setTab] = useState<"resumen" | "productos" | "plataforma" | "informes">("resumen")
+  const [tab, setTab] = useState<"resumen" | "productos" | "plataforma">("resumen")
   const [periodo, setPeriodo] = useState<PeriodoTendencias>("diario")
   const [data, setData] = useState<TendenciasResponse | null>(null)
   const [cargando, setCargando] = useState(true)
@@ -132,12 +129,6 @@ function AdminTendencias() {
   const [filtroEspecie, setFiltroEspecie] = useState("")
   const [filtroCategoria, setFiltroCategoria] = useState("")
   const [orden, setOrden] = useState<"tendencia" | "clics" | "tienda" | "pasoTienda">("tendencia")
-
-  const [reporteTexto, setReporteTexto] = useState<string | null>(null)
-  const [generando, setGenerando] = useState(false)
-  const [destinatario, setDestinatario] = useState("")
-  const [enviandoInforme, setEnviandoInforme] = useState(false)
-  const [notaInforme, setNotaInforme] = useState<string | null>(null)
 
   const cargar = useCallback(async () => {
     if (!session) return
@@ -150,7 +141,6 @@ function AdminTendencias() {
       const body = await res.json()
       if (!res.ok) throw new Error(body.error || "No se pudieron cargar las tendencias.")
       setData(body)
-      setReporteTexto(null)
     } catch (err) {
       setError(err instanceof Error ? err.message : "No se pudieron cargar las tendencias.")
     } finally {
@@ -182,67 +172,6 @@ function AdminTendencias() {
     return [...lista].sort((a, b) => key[orden](b) - key[orden](a))
   }, [data, filtroPyme, filtroEspecie, filtroCategoria, orden])
 
-  function generarResumen() {
-    if (!data) return
-    setGenerando(true)
-    setReporteTexto(analisisLocal(data.resumen))
-    setGenerando(false)
-  }
-
-  function pdfActual() {
-    if (!data) return null
-    const texto = reporteTexto ?? analisisLocal(data.resumen)
-    return construirInformePdf(data.resumen, data.plataforma, texto)
-  }
-
-  function descargarPdf() {
-    const doc = pdfActual()
-    if (!doc || !data) return
-    doc.save(`informe-tendencias-pettgo-${data.resumen.periodo}.pdf`)
-    setNotaInforme("Informe descargado.")
-  }
-
-  function descargarExcel() {
-    if (!data) return
-    const buffer = construirInformeExcel(data.resumen, data.plataforma)
-    const blob = new Blob([buffer], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" })
-    const url = URL.createObjectURL(blob)
-    const a = document.createElement("a")
-    a.href = url
-    a.download = `datos-tendencias-pettgo-${data.resumen.periodo}.xlsx`
-    a.click()
-    URL.revokeObjectURL(url)
-    setNotaInforme("Excel descargado.")
-  }
-
-  async function enviarPorCorreo() {
-    if (!session || !data) return
-    const doc = pdfActual()
-    if (!doc) return
-    setEnviandoInforme(true)
-    setNotaInforme(null)
-    try {
-      const pdfBase64 = doc.output("datauristring").split(",")[1]
-      const res = await fetch("/api/admin/tendencias/informe", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Authorization: `Bearer ${session.access_token}` },
-        body: JSON.stringify({
-          destinatario,
-          periodoLabel: data.resumen.periodo,
-          rangoTexto: data.resumen.rangoTexto,
-          pdfBase64,
-        }),
-      })
-      const body = await res.json()
-      if (!res.ok) throw new Error(body.error || "No se pudo enviar el informe.")
-      setNotaInforme(`Informe enviado a ${destinatario}.`)
-    } catch (err) {
-      setNotaInforme(err instanceof Error ? err.message : "No se pudo enviar el informe.")
-    } finally {
-      setEnviandoInforme(false)
-    }
-  }
-
   return (
     <div className="mx-auto max-w-6xl px-6 py-16">
       <Link to="/admin" className="text-sm font-semibold text-brand-700 hover:underline">
@@ -250,7 +179,13 @@ function AdminTendencias() {
       </Link>
 
       <h1 className="mt-4 font-heading text-3xl font-bold text-ink-900">Tendencias</h1>
-      <p className="mt-1 text-sm text-ink-500">Desempeño del catálogo de pymes e indicadores generales de PettGo.</p>
+      <p className="mt-1 text-sm text-ink-500">
+        Desempeño del catálogo de pymes e indicadores generales de PettGo. Para descargar o enviar el informe, ve a{" "}
+        <Link to="/admin/informes" className="font-semibold text-brand-700 hover:underline">
+          Informes
+        </Link>
+        .
+      </p>
 
       <nav className="mt-6 flex flex-wrap gap-2">
         {(
@@ -258,7 +193,6 @@ function AdminTendencias() {
             ["resumen", "Resumen ejecutivo"],
             ["productos", "Desempeño de productos"],
             ["plataforma", "Indicadores de plataforma"],
-            ["informes", "Informes y descargas"],
           ] as const
         ).map(([id, label]) => (
           <button
@@ -300,22 +234,6 @@ function AdminTendencias() {
             />
           )}
           {tab === "plataforma" && <PlataformaTab data={data} periodo={periodo} setPeriodo={setPeriodo} />}
-          {tab === "informes" && (
-            <InformesTab
-              periodo={periodo}
-              setPeriodo={setPeriodo}
-              reporteTexto={reporteTexto}
-              generando={generando}
-              onGenerar={generarResumen}
-              onPdf={descargarPdf}
-              onExcel={descargarExcel}
-              destinatario={destinatario}
-              setDestinatario={setDestinatario}
-              enviando={enviandoInforme}
-              onEnviar={enviarPorCorreo}
-              nota={notaInforme}
-            />
-          )}
         </div>
       )}
     </div>
@@ -964,113 +882,6 @@ function PlataformaTab({
           ))}
         </div>
         <NotaFuente texto="temas, respuestas y reportes del foro." />
-      </div>
-    </div>
-  )
-}
-
-function InformesTab({
-  periodo,
-  setPeriodo,
-  reporteTexto,
-  generando,
-  onGenerar,
-  onPdf,
-  onExcel,
-  destinatario,
-  setDestinatario,
-  enviando,
-  onEnviar,
-  nota,
-}: {
-  periodo: PeriodoTendencias
-  setPeriodo: (p: PeriodoTendencias) => void
-  reporteTexto: string | null
-  generando: boolean
-  onGenerar: () => void
-  onPdf: () => void
-  onExcel: () => void
-  destinatario: string
-  setDestinatario: (v: string) => void
-  enviando: boolean
-  onEnviar: () => void
-  nota: string | null
-}) {
-  return (
-    <div className="flex flex-col gap-6">
-      <div className="rounded-2xl border border-brand-100 bg-white p-5">
-        <h2 className="font-heading text-lg font-bold text-ink-900">Período del reporte</h2>
-        <p className="text-xs text-ink-500">Diario, semanal o mensual.</p>
-        <div className="mt-3">
-          <SelectorPeriodo periodo={periodo} onChange={setPeriodo} />
-        </div>
-      </div>
-
-      <div className="rounded-2xl border border-brand-100 bg-white p-5">
-        <h2 className="font-heading text-lg font-bold text-ink-900">Reporte del agente</h2>
-        <p className="text-xs text-ink-500">Analiza tendencias, productos estrella y pymes del período {periodo}.</p>
-        <button
-          type="button"
-          onClick={onGenerar}
-          disabled={generando}
-          className="mt-3 rounded-full bg-gradient-to-br from-brand-400 to-brand-600 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-brand-500/25 transition hover:shadow-lg disabled:opacity-60"
-        >
-          {generando ? "Analizando…" : "Generar reporte de tendencias"}
-        </button>
-        {reporteTexto && (
-          <>
-            <p className="mt-3 text-xs text-ink-400">Análisis automático, calculado con los datos del panel.</p>
-            <p className="mt-2 rounded-xl bg-brand-50 p-4 text-sm leading-relaxed text-ink-700">{reporteTexto}</p>
-          </>
-        )}
-      </div>
-
-      <div className="rounded-2xl border border-brand-100 bg-white p-5">
-        <h2 className="font-heading text-lg font-bold text-ink-900">Informe</h2>
-        <p className="text-xs text-ink-500">
-          El PDF incluye indicadores, el paso de interés a tienda, rankings, pymes y el análisis del agente. El Excel trae los datos
-          para trabajarlos.
-        </p>
-        <div className="mt-4 flex flex-wrap gap-3">
-          <button
-            type="button"
-            onClick={onPdf}
-            className="rounded-full bg-gradient-to-br from-brand-400 to-brand-600 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-brand-500/25 transition hover:shadow-lg"
-          >
-            Descargar informe PDF
-          </button>
-          <button
-            type="button"
-            onClick={onExcel}
-            className="rounded-full border border-ink-900/15 px-5 py-2.5 text-sm font-medium text-ink-600 hover:bg-brand-50"
-          >
-            Descargar datos (Excel)
-          </button>
-        </div>
-
-        <div className="mt-6 border-t border-brand-50 pt-5">
-          <h3 className="text-sm font-semibold text-ink-700">Enviar por correo</h3>
-          <div className="mt-2 flex flex-wrap items-center gap-3">
-            <input
-              type="email"
-              required
-              placeholder="correo@ejemplo.com"
-              value={destinatario}
-              onChange={(e) => setDestinatario(e.target.value)}
-              className="w-64 rounded-lg border border-ink-900/15 px-3 py-2 text-sm focus:border-brand-500 focus:outline-none"
-            />
-            <button
-              type="button"
-              onClick={onEnviar}
-              disabled={enviando || !destinatario}
-              className="rounded-full border border-ink-900/15 px-5 py-2.5 text-sm font-medium text-ink-600 hover:bg-brand-50 disabled:opacity-50"
-            >
-              {enviando ? "Enviando…" : "Enviar el PDF por correo"}
-            </button>
-          </div>
-        </div>
-
-        {nota && <p className="mt-3 text-sm text-ink-600">{nota}</p>}
       </div>
     </div>
   )
