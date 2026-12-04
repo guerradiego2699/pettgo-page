@@ -87,7 +87,7 @@ El reporte queda en `reportes/reporte.html`.
 
 ## Limitaciones conocidas
 
-- Instagram, Facebook y WhatsApp bloquean a los robots: esos enlaces se marcan como "no verificable automáticamente" (Menor) para revisarlos a mano.
+- Instagram, Facebook y WhatsApp bloquean a los robots: esos enlaces se marcan como "no verificable automáticamente" (Menor) para revisarlos a mano. Se informa una sola vez por pyme y red social (no producto por producto), indicando de qué red provienen.
 - El cruce BD ↔ sitio busca el nombre exacto del registro en el texto de las páginas recorridas. Si una página solo muestra los datos después de un filtro o búsqueda, hay que agregar esa ruta en `paginas_extra`.
 - GitHub puede retrasar las ejecuciones programadas unos minutos en horas de alta demanda.
 - El agente **solo lee y reporta**: no corrige datos por su cuenta. La corrección queda a cargo del área responsable.
