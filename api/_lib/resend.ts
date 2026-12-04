@@ -140,22 +140,33 @@ export async function enviarAvisoRespuesta(datos: DatosAviso) {
   })
 }
 
+export const TIPOS_INFORME = ["tendencias", "calidad", "mantenimiento"] as const
+
+const NOMBRE_TIPO: Record<(typeof TIPOS_INFORME)[number], string> = {
+  tendencias: "Tendencias",
+  calidad: "Control de calidad",
+  mantenimiento: "Mantenimiento",
+}
+
 interface DatosInforme {
   destinatario: string
-  periodoLabel: string
-  rangoTexto: string
+  tipo: (typeof TIPOS_INFORME)[number]
+  titulo: string
+  descripcion: string
+  nombreArchivo: string
   pdfBase64: string
 }
 
-// Envía el informe de Tendencias (PDF generado en el navegador) como adjunto.
-export async function enviarInformeTendencias(datos: DatosInforme) {
+// Envía un informe (PDF generado en el navegador) como adjunto. Lo usa la sección Informes del panel.
+export async function enviarInforme(datos: DatosInforme) {
+  const tipoTexto = NOMBRE_TIPO[datos.tipo]
   const html = `
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
       <tr><td style="padding:24px 16px;font-family:Arial,Helvetica,sans-serif;color:#292524;">
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:480px;margin:0 auto;">
           <tr><td>
-            <p style="margin:0 0 16px;font-size:15px;">Adjunto el informe de Tendencias de PettGo.</p>
-            <p style="margin:0 0 16px;font-size:14px;color:#57534e;">Período: ${datos.periodoLabel} · ${datos.rangoTexto}</p>
+            <p style="margin:0 0 16px;font-size:15px;">Adjunto el informe de ${escaparHtml(tipoTexto)} de PettGo.</p>
+            <p style="margin:0 0 16px;font-size:14px;color:#57534e;">${escaparHtml(datos.titulo)}<br />${escaparHtml(datos.descripcion)}</p>
             <p style="margin:24px 0 0;font-size:14px;">Equipo PettGo<br /><a href="https://pettgo.cl" style="color:#e08a3f;">pettgo.cl</a></p>
           </td></tr>
         </table>
@@ -166,15 +177,10 @@ export async function enviarInformeTendencias(datos: DatosInforme) {
   await resend.emails.send({
     from: "PettGo <contacto@pettgo.cl>",
     to: datos.destinatario,
-    subject: `Informe de Tendencias PettGo — ${datos.periodoLabel}`,
+    subject: `Informe de ${tipoTexto} PettGo — ${datos.titulo}`,
     html,
-    text: `Adjunto el informe de Tendencias de PettGo. Período: ${datos.periodoLabel} · ${datos.rangoTexto}`,
-    attachments: [
-      {
-        filename: `informe-tendencias-pettgo-${datos.periodoLabel.toLowerCase()}.pdf`,
-        content: datos.pdfBase64,
-      },
-    ],
+    text: `Adjunto el informe de ${tipoTexto} de PettGo. ${datos.titulo}. ${datos.descripcion}`,
+    attachments: [{ filename: datos.nombreArchivo, content: datos.pdfBase64 }],
   })
 }
 

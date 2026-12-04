@@ -45,7 +45,17 @@ function AdminHome() {
             📈
           </span>
           <h2 className="mt-3 font-heading text-lg font-bold text-ink-900">Tendencias</h2>
-          <p className="mt-1 text-sm text-ink-500">Desempeño de productos, indicadores de la plataforma e informes descargables.</p>
+          <p className="mt-1 text-sm text-ink-500">Desempeño de productos e indicadores de la plataforma.</p>
+        </Link>
+        <Link
+          to="/admin/informes"
+          className="rounded-2xl border border-brand-100 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg"
+        >
+          <span className="text-2xl" aria-hidden="true">
+            📄
+          </span>
+          <h2 className="mt-3 font-heading text-lg font-bold text-ink-900">Informes</h2>
+          <p className="mt-1 text-sm text-ink-500">Descargar o enviar por correo los informes de tendencias, calidad y mantenimiento.</p>
         </Link>
         <Link
           to="/admin/proyecto"
