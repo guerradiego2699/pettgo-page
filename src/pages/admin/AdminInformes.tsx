@@ -1,7 +1,7 @@
-import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react"
+import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from "react"
 import { Link } from "react-router-dom"
-import type { jsPDF } from "jspdf"
 import { useAuth } from "../../context/AuthContext"
+import { Acciones, BOTON_SECUNDARIO, descargarBlob, type InformeListo } from "../../components/AccionesInforme"
 import MarkdownVista from "../../components/MarkdownVista"
 import { construirInformePdf } from "../../lib/informePdf"
 import { construirInformeExcel } from "../../lib/informeExcel"
@@ -18,13 +18,15 @@ import {
 } from "../../lib/informesGithub"
 import type { PeriodoTendencias, TendenciasResponse } from "../../types/tendencias"
 
-type Seccion = "tendencias" | "calidad" | "mantenimiento"
-type TipoInforme = Seccion
+const FinanzasInformes = lazy(() => import("./FinanzasInformes"))
+
+type Seccion = "tendencias" | "calidad" | "mantenimiento" | "finanzas"
 
 const SECCIONES: { id: Seccion; label: string; ayuda: string }[] = [
   { id: "tendencias", label: "Tendencias", ayuda: "Desempeño del catálogo e indicadores de la plataforma." },
   { id: "calidad", label: "Control de calidad", ayuda: "Revisión de productos, datos y enlaces del agente de calidad." },
   { id: "mantenimiento", label: "Mantenimiento", ayuda: "Errores generales del sitio: chequeos semanales y revisiones profundas." },
+  { id: "finanzas", label: "Resumen financiero", ayuda: "Ingresos, egresos, suscriptores y proyección. Por ahora con datos simulados." },
 ]
 
 const PERIODOS: { id: PeriodoTendencias; label: string }[] = [
@@ -32,117 +34,6 @@ const PERIODOS: { id: PeriodoTendencias; label: string }[] = [
   { id: "semanal", label: "Semanal" },
   { id: "mensual", label: "Mensual" },
 ]
-
-const BOTON_PRIMARIO =
-  "rounded-full bg-gradient-to-br from-brand-400 to-brand-600 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-brand-500/25 transition hover:shadow-lg disabled:opacity-60"
-const BOTON_SECUNDARIO = "rounded-full border border-ink-900/15 px-5 py-2.5 text-sm font-medium text-ink-600 hover:bg-brand-50 disabled:opacity-50"
-
-function descargarBlob(contenido: BlobPart, tipo: string, nombre: string) {
-  const url = URL.createObjectURL(new Blob([contenido], { type: tipo }))
-  const a = document.createElement("a")
-  a.href = url
-  a.download = nombre
-  a.click()
-  URL.revokeObjectURL(url)
-}
-
-interface InformeListo {
-  tipo: TipoInforme
-  titulo: string
-  descripcion: string
-  nombreArchivo: string
-  pdf: () => jsPDF
-}
-
-// Barra común a los tres tipos: descargar el PDF y enviarlo por correo.
-function Acciones({
-  informe,
-  extras,
-  deshabilitado,
-}: {
-  informe: InformeListo | null
-  extras?: ReactNode
-  deshabilitado?: boolean
-}) {
-  const { session } = useAuth()
-  const [destinatario, setDestinatario] = useState("")
-  const [enviando, setEnviando] = useState(false)
-  const [nota, setNota] = useState<string | null>(null)
-
-  function descargar() {
-    if (!informe) return
-    informe.pdf().save(informe.nombreArchivo)
-    setNota("Informe descargado.")
-  }
-
-  async function enviar() {
-    if (!session || !informe) return
-    setEnviando(true)
-    setNota(null)
-    try {
-      const pdfBase64 = informe.pdf().output("datauristring").split(",")[1]
-      const res = await fetch("/api/admin/informes", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Authorization: `Bearer ${session.access_token}` },
-        body: JSON.stringify({
-          destinatario,
-          tipo: informe.tipo,
-          titulo: informe.titulo,
-          descripcion: informe.descripcion,
-          nombreArchivo: informe.nombreArchivo,
-          pdfBase64,
-        }),
-      })
-      const body = await res.json().catch(() => ({}))
-      if (!res.ok) throw new Error(body.error || "No se pudo enviar el informe.")
-      setNota(`Informe enviado a ${destinatario}.`)
-    } catch (err) {
-      setNota(err instanceof Error ? err.message : "No se pudo enviar el informe.")
-    } finally {
-      setEnviando(false)
-    }
-  }
-
-  const sinInforme = !informe || deshabilitado
-  return (
-    <div className="rounded-2xl border border-brand-100 bg-white p-5">
-      <h2 className="font-heading text-lg font-bold text-ink-900">Descargar o enviar</h2>
-      <div className="mt-3 flex flex-wrap gap-3">
-        <button type="button" onClick={descargar} disabled={sinInforme} className={BOTON_PRIMARIO}>
-          Descargar informe PDF
-        </button>
-        {extras}
-      </div>
-      <div className="mt-5 border-t border-brand-50 pt-4">
-        <h3 className="text-sm font-semibold text-ink-700">Enviar por correo</h3>
-        <form
-          className="mt-2 flex flex-wrap items-center gap-3"
-          onSubmit={(e) => {
-            e.preventDefault()
-            void enviar()
-          }}
-        >
-          <input
-            type="email"
-            required
-            placeholder="correo@ejemplo.com"
-            value={destinatario}
-            onChange={(e) => setDestinatario(e.target.value)}
-            className="w-64 rounded-lg border border-ink-900/15 px-3 py-2 text-sm focus:border-brand-500 focus:outline-none"
-          />
-          <button type="submit" disabled={enviando || !destinatario || sinInforme} className={BOTON_SECUNDARIO}>
-            {enviando ? "Enviando…" : "Enviar el PDF por correo"}
-          </button>
-        </form>
-      </div>
-      {nota && (
-        <p className="mt-3 text-sm text-ink-600" role="status">
-          {nota}
-        </p>
-      )}
-    </div>
-  )
-}
 
 // ---------- Tendencias ----------
 
@@ -453,7 +344,7 @@ function AdminInformes() {
       </Link>
       <h1 className="mt-4 font-heading text-3xl font-bold text-ink-900">Informes</h1>
       <p className="mt-1 text-sm text-ink-500">
-        Descarga o envía por correo los informes de tendencias y los que guardan los agentes de calidad y de mantenimiento.
+        Descarga o envía por correo los informes de tendencias, el resumen financiero y los que guardan los agentes de calidad y de mantenimiento.
       </p>
 
       <nav className="mt-6 flex flex-wrap gap-2" aria-label="Tipo de informe">
@@ -477,6 +368,11 @@ function AdminInformes() {
         {seccion === "tendencias" && <TendenciasInformes />}
         {seccion === "calidad" && <InformesGuardados key="calidad" tipo="calidad" />}
         {seccion === "mantenimiento" && <InformesGuardados key="mantenimiento" tipo="mantenimiento" />}
+        {seccion === "finanzas" && (
+          <Suspense fallback={<p className="text-ink-500">Cargando resumen financiero…</p>}>
+            <FinanzasInformes />
+          </Suspense>
+        )}
       </div>
     </div>
   )
