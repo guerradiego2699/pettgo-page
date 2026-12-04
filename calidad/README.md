@@ -2,6 +2,7 @@
 
 | Ejecución | Estado | Resultado |
 |---|---|---|
+| [2026-12-04 0251](2026-12-04_0251/resumen.md) · [HTML](2026-12-04_0251/reporte.html) | rojo | 16 críticos · 0 advertencias · 54 menores |
 | [2026-12-01 0026](2026-12-01_0026/resumen.md) · [HTML](2026-12-01_0026/reporte.html) | verde | 0 críticos · 15 advertencias · 12 menores |
 | [2026-11-23 2131](2026-11-23_2131/resumen.md) · [HTML](2026-11-23_2131/reporte.html) | verde | 0 críticos · 15 advertencias · 12 menores |
 | [2026-11-16 1941](2026-11-16_1941/resumen.md) · [HTML](2026-11-16_1941/reporte.html) | verde | 0 críticos · 14 advertencias · 46 menores |

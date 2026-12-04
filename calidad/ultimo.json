@@ -1,168 +1,178 @@
 {
-  "fecha": "2026-12-01T00:27:45.069111-03:00",
+  "fecha": "2026-12-04T02:53:44.075159-03:00",
   "sitio": "https://www.pettgo.cl",
   "conteo": {
-    "critico": 0,
-    "advertencia": 15,
-    "menor": 12
+    "critico": 16,
+    "advertencia": 0,
+    "menor": 54
   },
   "metricas": {
-    "registros_revisados": 24,
-    "paginas_recorridas": 35,
+    "registros_revisados": 40,
+    "paginas_recorridas": 51,
     "enlaces_externos": 3,
     "enlaces_productos": 23
   },
   "resumen_ia": "",
   "hallazgos": [
     {
-      "severidad": "advertencia",
+      "severidad": "critico",
       "origen": "Base de datos",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Dog Fest Duck meat sticks For adult Dogs (id b80bd18b-f372-4927-b4e8-9ae292079a98)",
-      "problema": "Valor no permitido en categoria",
-      "detalle": "'alimento' no corresponde a la oferta definida por el equipo",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Todos Los Santos (id 617bcf73-14d4-4b6c-9db9-798649063518)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
       "url": "",
-      "nuevo": false
+      "nuevo": true
     },
     {
-      "severidad": "advertencia",
+      "severidad": "critico",
       "origen": "Base de datos",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Kansa PET Maravilloso Patas de pollo deshidratadas (id f69b6971-47b4-4267-8653-4fe8df5f8351)",
-      "problema": "Valor no permitido en categoria",
-      "detalle": "'alimento' no corresponde a la oferta definida por el equipo",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Tolwaka (id b3d748d7-b168-438b-9dce-cb6d3d1a3fd6)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
       "url": "",
-      "nuevo": false
+      "nuevo": true
     },
     {
-      "severidad": "advertencia",
+      "severidad": "critico",
       "origen": "Base de datos",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Churu sabor Tuna (id 223e05d4-83ec-4cfe-a5de-55aeec5da2eb)",
-      "problema": "Valor no permitido en categoria",
-      "detalle": "'alimento' no corresponde a la oferta definida por el equipo",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Vet Zoone (id f13b2b7d-bbf9-4e45-9295-161b6fefce58)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
       "url": "",
-      "nuevo": false
+      "nuevo": true
     },
     {
-      "severidad": "advertencia",
+      "severidad": "critico",
       "origen": "Base de datos",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Churu sabor Salmón (id 0891a92e-dbc2-4370-a15b-e58a43571168)",
-      "problema": "Valor no permitido en categoria",
-      "detalle": "'alimento' no corresponde a la oferta definida por el equipo",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Vidal Vet (id 5b797915-e5f8-47da-b13c-6f19e15a8d23)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
       "url": "",
-      "nuevo": false
+      "nuevo": true
     },
     {
-      "severidad": "advertencia",
+      "severidad": "critico",
       "origen": "Base de datos",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Premios Dog Fest Duck Medallions de pato (id eef4d7ff-f585-48f0-9c9b-fd01ea392725)",
-      "problema": "Valor no permitido en categoria",
-      "detalle": "'alimento' no corresponde a la oferta definida por el equipo",
+      "entidad": "vets",
+      "registro": "Clínica y Farmacia Veterinaria El Arca de Noé (id f990979a-4e95-4257-b5b9-786c4e93d5ba)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
       "url": "",
-      "nuevo": false
+      "nuevo": true
     },
     {
-      "severidad": "advertencia",
+      "severidad": "critico",
       "origen": "Base de datos",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Snack Dog Fest Rabbit Drumsticks de conejo (id 3f10fe46-5085-4733-9f92-5c79d1cc475f)",
-      "problema": "Valor no permitido en categoria",
-      "detalle": "'alimento' no corresponde a la oferta definida por el equipo",
+      "entidad": "vets",
+      "registro": "Veterinaria Encina y Gómez Limitada (id 1d85d1ac-8034-4df0-bd2b-6b7cc7a80d54)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
       "url": "",
-      "nuevo": false
+      "nuevo": true
     },
     {
-      "severidad": "advertencia",
+      "severidad": "critico",
       "origen": "Base de datos",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Premios Dog Fest Meat Medallions con avestruz (id 7b2bfab3-81e8-4959-9a8e-889b97d2e890)",
-      "problema": "Valor no permitido en categoria",
-      "detalle": "'alimento' no corresponde a la oferta definida por el equipo",
+      "entidad": "vets",
+      "registro": "Sociedad Médico Veterinaria Tecnovet Limitada (id dc2d7aeb-9d3e-4352-a19f-73aa27e10811)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
       "url": "",
-      "nuevo": false
+      "nuevo": true
     },
     {
-      "severidad": "advertencia",
+      "severidad": "critico",
       "origen": "Base de datos",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Churu sabor Pollo con vegetales (id b9f42e6a-d2a6-4d78-9a3d-fc496cf3f6f3)",
-      "problema": "Valor no permitido en categoria",
-      "detalle": "'alimento' no corresponde a la oferta definida por el equipo",
+      "entidad": "vets",
+      "registro": "Veterinaria Los Alerces (id c1103e12-36ec-4562-969d-a38edb8f0980)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
       "url": "",
-      "nuevo": false
+      "nuevo": true
     },
     {
-      "severidad": "advertencia",
+      "severidad": "critico",
       "origen": "Base de datos",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Churu sabor Pollo (id 6dddf543-004d-4232-8c02-4eb57929d6f4)",
-      "problema": "Valor no permitido en categoria",
-      "detalle": "'alimento' no corresponde a la oferta definida por el equipo",
+      "entidad": "vets",
+      "registro": "Clínica Urgencia Veterinaria Rey Conan (id 0cf3e919-f966-4a0c-967b-66f3922ee3e6)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
       "url": "",
-      "nuevo": false
+      "nuevo": true
     },
     {
-      "severidad": "advertencia",
+      "severidad": "critico",
       "origen": "Base de datos",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Snack Dog Fest Duck Fillet on Chewy Stick de pato (id dcccdb54-b916-4d25-8060-9a5be1bdad59)",
-      "problema": "Valor no permitido en categoria",
-      "detalle": "'alimento' no corresponde a la oferta definida por el equipo",
+      "entidad": "vets",
+      "registro": "Zoolopatitas (id efac4dfb-a967-456a-8e04-70d88518718b)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
       "url": "",
-      "nuevo": false
+      "nuevo": true
     },
     {
-      "severidad": "advertencia",
+      "severidad": "critico",
       "origen": "Base de datos",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Snack Dog Fest Turkey Slices de pavo (id e79ab0d7-477b-432a-b8ac-5113f016d043)",
-      "problema": "Valor no permitido en categoria",
-      "detalle": "'alimento' no corresponde a la oferta definida por el equipo",
+      "entidad": "vets",
+      "registro": "Vetshelp (id 85a236c7-e214-4af7-b242-4a9435e78b27)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
       "url": "",
-      "nuevo": false
+      "nuevo": true
     },
     {
-      "severidad": "advertencia",
+      "severidad": "critico",
       "origen": "Base de datos",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Snack Dog Fest Lamb Meat Sticks de cordero y conejo (id 83991b9d-faeb-4131-8776-abeceb0626de)",
-      "problema": "Valor no permitido en categoria",
-      "detalle": "'alimento' no corresponde a la oferta definida por el equipo",
+      "entidad": "vets",
+      "registro": "ASIS - Clínica de Urgencias Veterinarias (id a6cf23f1-5d32-4f5e-984b-4124f7eb8f02)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
       "url": "",
-      "nuevo": false
+      "nuevo": true
     },
     {
-      "severidad": "advertencia",
+      "severidad": "critico",
       "origen": "Base de datos",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Premios SuniBonies Piel & Pelaje de SuniPet (id c4f6c9cf-1263-47a7-8936-0a6c5f456d01)",
-      "problema": "Valor no permitido en categoria",
-      "detalle": "'alimento' no corresponde a la oferta definida por el equipo",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Pets Friends (id 9df77dd6-5bef-4d7d-81d7-62200632ee1d)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
       "url": "",
-      "nuevo": false
+      "nuevo": true
     },
     {
-      "severidad": "advertencia",
+      "severidad": "critico",
       "origen": "Base de datos",
-      "entidad": "productos_pyme_publicos",
-      "registro": "SuniBonies de SuniPet (id 04664a26-75bd-4635-aacf-af09b8ef4c4c)",
-      "problema": "Valor no permitido en categoria",
-      "detalle": "'alimento' no corresponde a la oferta definida por el equipo",
+      "entidad": "vets",
+      "registro": "Pets Familiy (id 297228a3-d486-4044-8116-0503bd607c2a)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
       "url": "",
-      "nuevo": false
+      "nuevo": true
     },
     {
-      "severidad": "advertencia",
+      "severidad": "critico",
       "origen": "Base de datos",
-      "entidad": "productos_pyme_publicos",
-      "registro": "PETFAMILY CERDO NÓRDICO (id c5aa2d4e-3c4f-4c7c-a739-9358547ac0d2)",
-      "problema": "Valor no permitido en categoria",
-      "detalle": "'alimento' no corresponde a la oferta definida por el equipo",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Agustina (id e21fd5c6-f5df-4542-bae2-d96c7731472d)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
       "url": "",
-      "nuevo": false
+      "nuevo": true
+    },
+    {
+      "severidad": "critico",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Francal (id 9b676a15-3da3-4d69-a4d4-49f9de8f2392)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
     },
     {
       "severidad": "menor",
@@ -176,93 +186,513 @@
     },
     {
       "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Todos Los Santos (id 617bcf73-14d4-4b6c-9db9-798649063518)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Todos Los Santos (id 617bcf73-14d4-4b6c-9db9-798649063518)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Todos Los Santos (id 617bcf73-14d4-4b6c-9db9-798649063518)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Tolwaka (id b3d748d7-b168-438b-9dce-cb6d3d1a3fd6)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Tolwaka (id b3d748d7-b168-438b-9dce-cb6d3d1a3fd6)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Tolwaka (id b3d748d7-b168-438b-9dce-cb6d3d1a3fd6)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Vet Zoone (id f13b2b7d-bbf9-4e45-9295-161b6fefce58)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Vet Zoone (id f13b2b7d-bbf9-4e45-9295-161b6fefce58)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Vet Zoone (id f13b2b7d-bbf9-4e45-9295-161b6fefce58)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Vidal Vet (id 5b797915-e5f8-47da-b13c-6f19e15a8d23)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Vidal Vet (id 5b797915-e5f8-47da-b13c-6f19e15a8d23)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Vidal Vet (id 5b797915-e5f8-47da-b13c-6f19e15a8d23)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica y Farmacia Veterinaria El Arca de Noé (id f990979a-4e95-4257-b5b9-786c4e93d5ba)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica y Farmacia Veterinaria El Arca de Noé (id f990979a-4e95-4257-b5b9-786c4e93d5ba)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica y Farmacia Veterinaria El Arca de Noé (id f990979a-4e95-4257-b5b9-786c4e93d5ba)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Encina y Gómez Limitada (id 1d85d1ac-8034-4df0-bd2b-6b7cc7a80d54)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Encina y Gómez Limitada (id 1d85d1ac-8034-4df0-bd2b-6b7cc7a80d54)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Encina y Gómez Limitada (id 1d85d1ac-8034-4df0-bd2b-6b7cc7a80d54)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Sociedad Médico Veterinaria Tecnovet Limitada (id dc2d7aeb-9d3e-4352-a19f-73aa27e10811)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Sociedad Médico Veterinaria Tecnovet Limitada (id dc2d7aeb-9d3e-4352-a19f-73aa27e10811)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Sociedad Médico Veterinaria Tecnovet Limitada (id dc2d7aeb-9d3e-4352-a19f-73aa27e10811)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Los Alerces (id c1103e12-36ec-4562-969d-a38edb8f0980)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Los Alerces (id c1103e12-36ec-4562-969d-a38edb8f0980)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Los Alerces (id c1103e12-36ec-4562-969d-a38edb8f0980)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Urgencia Veterinaria Rey Conan (id 0cf3e919-f966-4a0c-967b-66f3922ee3e6)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Urgencia Veterinaria Rey Conan (id 0cf3e919-f966-4a0c-967b-66f3922ee3e6)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Urgencia Veterinaria Rey Conan (id 0cf3e919-f966-4a0c-967b-66f3922ee3e6)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Zoolopatitas (id efac4dfb-a967-456a-8e04-70d88518718b)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Zoolopatitas (id efac4dfb-a967-456a-8e04-70d88518718b)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Zoolopatitas (id efac4dfb-a967-456a-8e04-70d88518718b)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Vetshelp (id 85a236c7-e214-4af7-b242-4a9435e78b27)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Vetshelp (id 85a236c7-e214-4af7-b242-4a9435e78b27)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Vetshelp (id 85a236c7-e214-4af7-b242-4a9435e78b27)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "ASIS - Clínica de Urgencias Veterinarias (id a6cf23f1-5d32-4f5e-984b-4124f7eb8f02)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "ASIS - Clínica de Urgencias Veterinarias (id a6cf23f1-5d32-4f5e-984b-4124f7eb8f02)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "ASIS - Clínica de Urgencias Veterinarias (id a6cf23f1-5d32-4f5e-984b-4124f7eb8f02)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Pets Friends (id 9df77dd6-5bef-4d7d-81d7-62200632ee1d)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Pets Friends (id 9df77dd6-5bef-4d7d-81d7-62200632ee1d)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Pets Friends (id 9df77dd6-5bef-4d7d-81d7-62200632ee1d)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Pets Familiy (id 297228a3-d486-4044-8116-0503bd607c2a)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Pets Familiy (id 297228a3-d486-4044-8116-0503bd607c2a)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Pets Familiy (id 297228a3-d486-4044-8116-0503bd607c2a)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Agustina (id e21fd5c6-f5df-4542-bae2-d96c7731472d)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Agustina (id e21fd5c6-f5df-4542-bae2-d96c7731472d)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Agustina (id e21fd5c6-f5df-4542-bae2-d96c7731472d)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Francal (id 9b676a15-3da3-4d69-a4d4-49f9de8f2392)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Francal (id 9b676a15-3da3-4d69-a4d4-49f9de8f2392)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Francal (id 9b676a15-3da3-4d69-a4d4-49f9de8f2392)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
       "origen": "Enlace del registro",
       "entidad": "productos_pyme_publicos",
-      "registro": "Champu para perros espuma (id f393e0a7-a56c-4abf-8d07-e3f3b14c4ff8)",
+      "registro": "Pyme: Pettgo Test (1 producto)",
       "problema": "Temática no verificable automáticamente",
-      "detalle": "https://www.instagram.com/pettgocl/: red social que bloquea robots; revisar a mano que sea de mascotas",
+      "detalle": "Los enlaces de esta pyme son de Instagram, que bloquea a los robots; revisar a mano una vez que el perfil sea de mascotas. Productos: Champu para perros espuma",
       "url": "https://www.instagram.com/pettgocl/",
-      "nuevo": false
+      "nuevo": true
     },
     {
       "severidad": "menor",
       "origen": "Enlace del registro",
       "entidad": "productos_pyme_publicos",
-      "registro": "Pelota olfativa (id cba4019c-9c53-4305-8d79-3ac97ad29c7f)",
+      "registro": "Pyme: Mundo de Blue (7 productos)",
       "problema": "Temática no verificable automáticamente",
-      "detalle": "https://www.instagram.com/mundo.deblue/: red social que bloquea robots; revisar a mano que sea de mascotas",
+      "detalle": "Los enlaces de esta pyme son de Instagram, que bloquea a los robots; revisar a mano una vez que el perfil sea de mascotas. Productos: Pelota olfativa, Pelota Didáctica y 5 más",
       "url": "https://www.instagram.com/mundo.deblue/",
-      "nuevo": false
+      "nuevo": true
     },
     {
       "severidad": "menor",
       "origen": "Enlace del registro",
       "entidad": "productos_pyme_publicos",
-      "registro": "Pelota Didáctica (id e945d2c0-d088-4b1a-841c-5f534a2f758e)",
+      "registro": "Pyme: Jacky Pet Shop 23 (1 producto)",
       "problema": "Temática no verificable automáticamente",
-      "detalle": "https://www.instagram.com/mundo.deblue/: red social que bloquea robots; revisar a mano que sea de mascotas",
-      "url": "https://www.instagram.com/mundo.deblue/",
-      "nuevo": false
-    },
-    {
-      "severidad": "menor",
-      "origen": "Enlace del registro",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Manta olfativa (id 6d4a0f5e-b5f2-4c69-9058-a186124958b6)",
-      "problema": "Temática no verificable automáticamente",
-      "detalle": "https://www.instagram.com/mundo.deblue/: red social que bloquea robots; revisar a mano que sea de mascotas",
-      "url": "https://www.instagram.com/mundo.deblue/",
-      "nuevo": false
-    },
-    {
-      "severidad": "menor",
-      "origen": "Enlace del registro",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Peluche Mordedor (id 3381254b-6b8d-40c8-8b88-87cff3308ef4)",
-      "problema": "Temática no verificable automáticamente",
-      "detalle": "https://www.instagram.com/mundo.deblue/: red social que bloquea robots; revisar a mano que sea de mascotas",
-      "url": "https://www.instagram.com/mundo.deblue/",
-      "nuevo": false
-    },
-    {
-      "severidad": "menor",
-      "origen": "Enlace del registro",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Dispensador Cilindríco (id b32e8127-7ddb-4c7d-95f9-5d4e39707460)",
-      "problema": "Temática no verificable automáticamente",
-      "detalle": "https://www.instagram.com/mundo.deblue/: red social que bloquea robots; revisar a mano que sea de mascotas",
-      "url": "https://www.instagram.com/mundo.deblue/",
-      "nuevo": false
-    },
-    {
-      "severidad": "menor",
-      "origen": "Enlace del registro",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Pelota rodante automática USB (id a38e9d8a-8f4d-4717-8e58-1b3caa8ce697)",
-      "problema": "Temática no verificable automáticamente",
-      "detalle": "https://www.instagram.com/mundo.deblue/: red social que bloquea robots; revisar a mano que sea de mascotas",
-      "url": "https://www.instagram.com/mundo.deblue/",
-      "nuevo": false
-    },
-    {
-      "severidad": "menor",
-      "origen": "Enlace del registro",
-      "entidad": "productos_pyme_publicos",
-      "registro": "PETFAMILY CERDO NÓRDICO (id c5aa2d4e-3c4f-4c7c-a739-9358547ac0d2)",
-      "problema": "Temática no verificable automáticamente",
-      "detalle": "https://www.instagram.com/p/DfZ6J1yB1-A/: red social que bloquea robots; revisar a mano que sea de mascotas",
+      "detalle": "Los enlaces de esta pyme son de Instagram, que bloquea a los robots; revisar a mano una vez que el perfil sea de mascotas. Productos: PETFAMILY CERDO NÓRDICO",
       "url": "https://www.instagram.com/p/DfZ6J1yB1-A/",
-      "nuevo": false
-    },
-    {
-      "severidad": "menor",
-      "origen": "Enlace del registro",
-      "entidad": "productos_pyme_publicos",
-      "registro": "Puzzle (id ab02042f-437e-4976-b82f-bf5dc3f75dd4)",
-      "problema": "Temática no verificable automáticamente",
-      "detalle": "https://www.instagram.com/mundo.deblue/: red social que bloquea robots; revisar a mano que sea de mascotas",
-      "url": "https://www.instagram.com/mundo.deblue/",
-      "nuevo": false
+      "nuevo": true
     },
     {
       "severidad": "menor",

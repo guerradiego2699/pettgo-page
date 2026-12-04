@@ -1,0 +1,718 @@
+{
+  "fecha": "2026-12-04T02:53:44.075159-03:00",
+  "sitio": "https://www.pettgo.cl",
+  "conteo": {
+    "critico": 16,
+    "advertencia": 0,
+    "menor": 54
+  },
+  "metricas": {
+    "registros_revisados": 40,
+    "paginas_recorridas": 51,
+    "enlaces_externos": 3,
+    "enlaces_productos": 23
+  },
+  "resumen_ia": "",
+  "hallazgos": [
+    {
+      "severidad": "critico",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Todos Los Santos (id 617bcf73-14d4-4b6c-9db9-798649063518)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "critico",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Tolwaka (id b3d748d7-b168-438b-9dce-cb6d3d1a3fd6)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "critico",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Vet Zoone (id f13b2b7d-bbf9-4e45-9295-161b6fefce58)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "critico",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Vidal Vet (id 5b797915-e5f8-47da-b13c-6f19e15a8d23)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "critico",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica y Farmacia Veterinaria El Arca de Noé (id f990979a-4e95-4257-b5b9-786c4e93d5ba)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "critico",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Encina y Gómez Limitada (id 1d85d1ac-8034-4df0-bd2b-6b7cc7a80d54)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "critico",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Sociedad Médico Veterinaria Tecnovet Limitada (id dc2d7aeb-9d3e-4352-a19f-73aa27e10811)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "critico",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Los Alerces (id c1103e12-36ec-4562-969d-a38edb8f0980)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "critico",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Urgencia Veterinaria Rey Conan (id 0cf3e919-f966-4a0c-967b-66f3922ee3e6)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "critico",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Zoolopatitas (id efac4dfb-a967-456a-8e04-70d88518718b)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "critico",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Vetshelp (id 85a236c7-e214-4af7-b242-4a9435e78b27)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "critico",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "ASIS - Clínica de Urgencias Veterinarias (id a6cf23f1-5d32-4f5e-984b-4124f7eb8f02)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "critico",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Pets Friends (id 9df77dd6-5bef-4d7d-81d7-62200632ee1d)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "critico",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Pets Familiy (id 297228a3-d486-4044-8116-0503bd607c2a)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "critico",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Agustina (id e21fd5c6-f5df-4542-bae2-d96c7731472d)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "critico",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Francal (id 9b676a15-3da3-4d69-a4d4-49f9de8f2392)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clinica Veterinaria Santa Barbara (id e95febde-6039-48bf-ae9f-e6c1287156df)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": false
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Todos Los Santos (id 617bcf73-14d4-4b6c-9db9-798649063518)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Todos Los Santos (id 617bcf73-14d4-4b6c-9db9-798649063518)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Todos Los Santos (id 617bcf73-14d4-4b6c-9db9-798649063518)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Tolwaka (id b3d748d7-b168-438b-9dce-cb6d3d1a3fd6)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Tolwaka (id b3d748d7-b168-438b-9dce-cb6d3d1a3fd6)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Tolwaka (id b3d748d7-b168-438b-9dce-cb6d3d1a3fd6)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Vet Zoone (id f13b2b7d-bbf9-4e45-9295-161b6fefce58)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Vet Zoone (id f13b2b7d-bbf9-4e45-9295-161b6fefce58)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Vet Zoone (id f13b2b7d-bbf9-4e45-9295-161b6fefce58)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Vidal Vet (id 5b797915-e5f8-47da-b13c-6f19e15a8d23)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Vidal Vet (id 5b797915-e5f8-47da-b13c-6f19e15a8d23)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Vidal Vet (id 5b797915-e5f8-47da-b13c-6f19e15a8d23)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica y Farmacia Veterinaria El Arca de Noé (id f990979a-4e95-4257-b5b9-786c4e93d5ba)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica y Farmacia Veterinaria El Arca de Noé (id f990979a-4e95-4257-b5b9-786c4e93d5ba)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica y Farmacia Veterinaria El Arca de Noé (id f990979a-4e95-4257-b5b9-786c4e93d5ba)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Encina y Gómez Limitada (id 1d85d1ac-8034-4df0-bd2b-6b7cc7a80d54)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Encina y Gómez Limitada (id 1d85d1ac-8034-4df0-bd2b-6b7cc7a80d54)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Encina y Gómez Limitada (id 1d85d1ac-8034-4df0-bd2b-6b7cc7a80d54)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Sociedad Médico Veterinaria Tecnovet Limitada (id dc2d7aeb-9d3e-4352-a19f-73aa27e10811)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Sociedad Médico Veterinaria Tecnovet Limitada (id dc2d7aeb-9d3e-4352-a19f-73aa27e10811)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Sociedad Médico Veterinaria Tecnovet Limitada (id dc2d7aeb-9d3e-4352-a19f-73aa27e10811)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Los Alerces (id c1103e12-36ec-4562-969d-a38edb8f0980)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Los Alerces (id c1103e12-36ec-4562-969d-a38edb8f0980)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Los Alerces (id c1103e12-36ec-4562-969d-a38edb8f0980)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Urgencia Veterinaria Rey Conan (id 0cf3e919-f966-4a0c-967b-66f3922ee3e6)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Urgencia Veterinaria Rey Conan (id 0cf3e919-f966-4a0c-967b-66f3922ee3e6)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Urgencia Veterinaria Rey Conan (id 0cf3e919-f966-4a0c-967b-66f3922ee3e6)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Zoolopatitas (id efac4dfb-a967-456a-8e04-70d88518718b)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Zoolopatitas (id efac4dfb-a967-456a-8e04-70d88518718b)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Zoolopatitas (id efac4dfb-a967-456a-8e04-70d88518718b)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Vetshelp (id 85a236c7-e214-4af7-b242-4a9435e78b27)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Vetshelp (id 85a236c7-e214-4af7-b242-4a9435e78b27)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Vetshelp (id 85a236c7-e214-4af7-b242-4a9435e78b27)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "ASIS - Clínica de Urgencias Veterinarias (id a6cf23f1-5d32-4f5e-984b-4124f7eb8f02)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "ASIS - Clínica de Urgencias Veterinarias (id a6cf23f1-5d32-4f5e-984b-4124f7eb8f02)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "ASIS - Clínica de Urgencias Veterinarias (id a6cf23f1-5d32-4f5e-984b-4124f7eb8f02)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Pets Friends (id 9df77dd6-5bef-4d7d-81d7-62200632ee1d)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Pets Friends (id 9df77dd6-5bef-4d7d-81d7-62200632ee1d)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Pets Friends (id 9df77dd6-5bef-4d7d-81d7-62200632ee1d)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Pets Familiy (id 297228a3-d486-4044-8116-0503bd607c2a)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Pets Familiy (id 297228a3-d486-4044-8116-0503bd607c2a)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Pets Familiy (id 297228a3-d486-4044-8116-0503bd607c2a)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Agustina (id e21fd5c6-f5df-4542-bae2-d96c7731472d)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Agustina (id e21fd5c6-f5df-4542-bae2-d96c7731472d)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Clínica Veterinaria Agustina (id e21fd5c6-f5df-4542-bae2-d96c7731472d)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Francal (id 9b676a15-3da3-4d69-a4d4-49f9de8f2392)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Francal (id 9b676a15-3da3-4d69-a4d4-49f9de8f2392)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "vets",
+      "registro": "Veterinaria Francal (id 9b676a15-3da3-4d69-a4d4-49f9de8f2392)",
+      "problema": "Campo vacío: schedule",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Enlace del registro",
+      "entidad": "productos_pyme_publicos",
+      "registro": "Pyme: Pettgo Test (1 producto)",
+      "problema": "Temática no verificable automáticamente",
+      "detalle": "Los enlaces de esta pyme son de Instagram, que bloquea a los robots; revisar a mano una vez que el perfil sea de mascotas. Productos: Champu para perros espuma",
+      "url": "https://www.instagram.com/pettgocl/",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Enlace del registro",
+      "entidad": "productos_pyme_publicos",
+      "registro": "Pyme: Mundo de Blue (7 productos)",
+      "problema": "Temática no verificable automáticamente",
+      "detalle": "Los enlaces de esta pyme son de Instagram, que bloquea a los robots; revisar a mano una vez que el perfil sea de mascotas. Productos: Pelota olfativa, Pelota Didáctica y 5 más",
+      "url": "https://www.instagram.com/mundo.deblue/",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Enlace del registro",
+      "entidad": "productos_pyme_publicos",
+      "registro": "Pyme: Jacky Pet Shop 23 (1 producto)",
+      "problema": "Temática no verificable automáticamente",
+      "detalle": "Los enlaces de esta pyme son de Instagram, que bloquea a los robots; revisar a mano una vez que el perfil sea de mascotas. Productos: PETFAMILY CERDO NÓRDICO",
+      "url": "https://www.instagram.com/p/DfZ6J1yB1-A/",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Sitio web",
+      "entidad": "https://www.pettgo.cl/mapa",
+      "registro": "+",
+      "problema": "Enlace o botón sin destino",
+      "detalle": "href='#'",
+      "url": "https://www.pettgo.cl/mapa",
+      "nuevo": false
+    },
+    {
+      "severidad": "menor",
+      "origen": "Sitio web",
+      "entidad": "https://www.pettgo.cl/mapa",
+      "registro": "−",
+      "problema": "Enlace o botón sin destino",
+      "detalle": "href='#'",
+      "url": "https://www.pettgo.cl/mapa",
+      "nuevo": false
+    }
+  ]
+}
