@@ -68,6 +68,16 @@ function AdminHome() {
           <p className="mt-1 text-sm text-ink-500">Actividades, dependencias, riesgos, hitos y auditoría del equipo.</p>
         </Link>
         <Link
+          to="/admin/control-gestion"
+          className="rounded-2xl border border-brand-100 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg"
+        >
+          <span className="text-2xl" aria-hidden="true">
+            🎯
+          </span>
+          <h2 className="mt-3 font-heading text-lg font-bold text-ink-900">Control de gestión</h2>
+          <p className="mt-1 text-sm text-ink-500">KPI, semáforo por área, tareas, decisiones e informes semanales del equipo.</p>
+        </Link>
+        <Link
           to="/admin/usuarios"
           className="rounded-2xl border border-brand-100 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg"
         >
