@@ -1,14 +1,14 @@
 {
-  "fecha": "2026-12-04T02:56:33.348256-03:00",
+  "fecha": "2026-12-07T23:47:05.169506-03:00",
   "sitio": "https://www.pettgo.cl",
   "conteo": {
     "critico": 16,
-    "advertencia": 0,
-    "menor": 54
+    "advertencia": 10,
+    "menor": 74
   },
   "metricas": {
-    "registros_revisados": 40,
-    "paginas_recorridas": 51,
+    "registros_revisados": 50,
+    "paginas_recorridas": 61,
     "enlaces_externos": 3,
     "enlaces_productos": 23
   },
@@ -173,6 +173,306 @@
       "detalle": "",
       "url": "",
       "nuevo": false
+    },
+    {
+      "severidad": "advertencia",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dra. Camila Soto Reyes – Cardiología veterinaria (id 9f6fff49-76d4-46c8-83a0-802594653413)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "advertencia",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dr. Matías Fuentes Araya – Dermatología veterinaria (id 7534a9b3-47c0-4f99-90a3-d84afc3e6353)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "advertencia",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dra. Valentina Rojas Pino – Oftalmología veterinaria (id 32db745e-732f-49f1-80e5-97eb665f1bea)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "advertencia",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dr. Ignacio Paredes Muñoz – Traumatología y ortopedia (id 993c316e-3104-42bb-b058-f504e31f80c3)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "advertencia",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dra. Francisca Molina Vera – Nutrición clínica (id 8e2ae962-b0f1-4101-b5f7-4b1df6c8596c)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "advertencia",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dr. Sebastián Contreras León – Odontología veterinaria (id ef626734-8c59-4d7a-84e7-0c979e9d654e)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "advertencia",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dra. Javiera Núñez Tapia – Medicina interna (id e4957859-424c-4d0f-9839-ca62308d1658)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "advertencia",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dr. Tomás Herrera Bravo – Etología y conducta (id f8bacda4-8262-467e-8d89-7c37e0f4afb6)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "advertencia",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Peluquería canina y felina Pelo & Patas (id 2f20bd5c-21f7-4694-beba-7412ab2d79dc)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "advertencia",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Paseos Caninos Rodrigo Salazar (id c5a104fc-bdad-4730-808a-0b089b096e4a)",
+      "problema": "Campo vacío: phone",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dra. Camila Soto Reyes – Cardiología veterinaria (id 9f6fff49-76d4-46c8-83a0-802594653413)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dra. Camila Soto Reyes – Cardiología veterinaria (id 9f6fff49-76d4-46c8-83a0-802594653413)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dr. Matías Fuentes Araya – Dermatología veterinaria (id 7534a9b3-47c0-4f99-90a3-d84afc3e6353)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dr. Matías Fuentes Araya – Dermatología veterinaria (id 7534a9b3-47c0-4f99-90a3-d84afc3e6353)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dra. Valentina Rojas Pino – Oftalmología veterinaria (id 32db745e-732f-49f1-80e5-97eb665f1bea)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dra. Valentina Rojas Pino – Oftalmología veterinaria (id 32db745e-732f-49f1-80e5-97eb665f1bea)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dr. Ignacio Paredes Muñoz – Traumatología y ortopedia (id 993c316e-3104-42bb-b058-f504e31f80c3)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dr. Ignacio Paredes Muñoz – Traumatología y ortopedia (id 993c316e-3104-42bb-b058-f504e31f80c3)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dra. Francisca Molina Vera – Nutrición clínica (id 8e2ae962-b0f1-4101-b5f7-4b1df6c8596c)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dra. Francisca Molina Vera – Nutrición clínica (id 8e2ae962-b0f1-4101-b5f7-4b1df6c8596c)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dr. Sebastián Contreras León – Odontología veterinaria (id ef626734-8c59-4d7a-84e7-0c979e9d654e)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dr. Sebastián Contreras León – Odontología veterinaria (id ef626734-8c59-4d7a-84e7-0c979e9d654e)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dra. Javiera Núñez Tapia – Medicina interna (id e4957859-424c-4d0f-9839-ca62308d1658)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dra. Javiera Núñez Tapia – Medicina interna (id e4957859-424c-4d0f-9839-ca62308d1658)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dr. Tomás Herrera Bravo – Etología y conducta (id f8bacda4-8262-467e-8d89-7c37e0f4afb6)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Dr. Tomás Herrera Bravo – Etología y conducta (id f8bacda4-8262-467e-8d89-7c37e0f4afb6)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Peluquería canina y felina Pelo & Patas (id 2f20bd5c-21f7-4694-beba-7412ab2d79dc)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Peluquería canina y felina Pelo & Patas (id 2f20bd5c-21f7-4694-beba-7412ab2d79dc)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Paseos Caninos Rodrigo Salazar (id c5a104fc-bdad-4730-808a-0b089b096e4a)",
+      "problema": "Campo vacío: contact_email",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
+    },
+    {
+      "severidad": "menor",
+      "origen": "Base de datos",
+      "entidad": "specialists",
+      "registro": "Paseos Caninos Rodrigo Salazar (id c5a104fc-bdad-4730-808a-0b089b096e4a)",
+      "problema": "Campo vacío: photos",
+      "detalle": "",
+      "url": "",
+      "nuevo": true
     },
     {
       "severidad": "menor",
