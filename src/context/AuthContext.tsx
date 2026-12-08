@@ -29,7 +29,24 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [profile, setProfile] = useState<Profile | null>(null)
   const [loading, setLoading] = useState(true)
 
+  // Una fila por usuario y día: sirve para medir los usuarios activos mensuales (control de gestión).
+  function registrarIngreso(userId: string) {
+    const hoy = new Date().toLocaleDateString("sv-SE", { timeZone: "America/Santiago" })
+    const clave = `pettgo-ingreso-${userId}`
+    try {
+      if (sessionStorage.getItem(clave) === hoy) return
+      sessionStorage.setItem(clave, hoy)
+    } catch {
+      /* sin sessionStorage: se registra igual */
+    }
+    void supabase
+      .from("registro_ingresos")
+      .upsert({ user_id: userId, dia: hoy }, { onConflict: "user_id,dia", ignoreDuplicates: true })
+      .then(() => undefined)
+  }
+
   async function loadProfile(userId: string) {
+    registrarIngreso(userId)
     const { data } = await supabase.from("profiles").select("*").eq("id", userId).single()
     setProfile(data)
   }
