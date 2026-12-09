@@ -290,7 +290,13 @@ function alerts(r,pr){const out=[];if(!r.length)return out;const w=r.at(-1);
   return out.sort((a,b)=>(a.sev==="bad"?0:1)-(b.sev==="bad"?0:1)||a.rank-b.rank)}
 
 /* ---------- Cabecera, período y pestañas ---------- */
-function ensurePeriod(){const ws=WK();if(!UI.period)UI.period={type:"week",key:lastClosedWeek()};const p=UI.period;if(p.type==="week"&&!ws.includes(p.key))p.key=lastClosedWeek();if(["month","quarter","year"].includes(p.type)){const opts=periodOptions(p.type).map(o=>o[0]);if(!opts.includes(p.key))p.key=opts[0]}if(p.type==="custom"){p.from=p.from||ws[0];p.to=p.to||iso(addDays(parse(ws.at(-1)),6))}}
+/* Al abrir el tablero se muestra la última semana cerrada. Si en esa semana algún KPI primario no tiene valor (por ejemplo,
+   una semana sin visitas deja el interés comercial sin denominador), se muestra todo el período registrado para que no
+   aparezcan vacíos. */
+function periodoInicial(){const ws=WK();const sem={type:"week",key:lastClosedWeek()};if(!ws.length)return sem;
+  const r=[sem.key];const sinValor=PRIM.filter(k=>op(k.req)).some(k=>{const v=val(k,r);return v==null||Number.isNaN(v)});
+  return sinValor?{type:"custom",from:ws[0],to:iso(addDays(parse(ws.at(-1)),6))}:sem}
+function ensurePeriod(){const ws=WK();if(!UI.period)UI.period=periodoInicial();const p=UI.period;if(p.type==="week"&&!ws.includes(p.key))p.key=lastClosedWeek();if(["month","quarter","year"].includes(p.type)){const opts=periodOptions(p.type).map(o=>o[0]);if(!opts.includes(p.key))p.key=opts[0]}if(p.type==="custom"){p.from=p.from||ws[0];p.to=p.to||iso(addDays(parse(ws.at(-1)),6))}}
 function renderPeriod(){const p=UI.period;const box=$("#periodBox");
   box.innerHTML=`<label class="muted small" for="pType">Período</label><select id="pType">${PTYPES.map(([v,l])=>`<option value="${v}" ${p.type===v?"selected":""}>${l}</option>`).join("")}</select>${p.type==="custom"?`<input type="date" id="pFrom" aria-label="Desde" value="${esc(p.from)}"><input type="date" id="pTo" aria-label="Hasta" value="${esc(p.to)}"><button class="btn sm" type="button" id="pApply">Aplicar</button>`:`<select id="pKey" aria-label="Elegir período">${periodOptions(p.type).map(([k,l])=>`<option value="${k}" ${k===p.key?"selected":""}>${esc(l)}</option>`).join("")}</select>`}`;
   $("#pType").onchange=e=>{const t=e.target.value;if(t==="week")UI.period={type:t,key:lastClosedWeek()};else if(t==="custom"){const r=rangeOf(UI.period);UI.period={type:t,from:r[0]||WK()[0],to:iso(addDays(parse((r.at(-1)||WK().at(-1))),6))}}else{const d=parse(lastClosedWeek());const key=t==="month"?`${d.getFullYear()}-${pad(d.getMonth()+1)}`:t==="quarter"?`${d.getFullYear()}-T${Math.floor(d.getMonth()/3)+1}`:String(d.getFullYear());UI.period={type:t,key}}render()};
